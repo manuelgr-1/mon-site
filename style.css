@@ -100,9 +100,13 @@ button{
 }
 .whatsapp{
     position: fixed;
-    bottom: 0;
+    bottom: 1rem;
     right: 1rem;
-    border: 0;
-    border-radius: 0.75rem;
-    
+    border: 1px solid green;
+    border-radius: 0.5rem;
+    background-color: green;
+    text-decoration: none;
+    color: white;
+    padding: 0.4rem;
+    box-shadow: 1px 4px 12px rgb( 0, 2 ,1,0.3);
 }
