@@ -1,0 +1,19 @@
+body{
+    background-color: whitesmoke;
+    font-family: "Poppins",sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.6;
+}
+h1, h2, a{
+    color: rgb(122, 27, 16);
+}
+a{
+    font-weight: 700;
+}
+footer{
+    text-align: center;
+}
+.intro{
+    font-size: 22px;
+}
