@@ -1,3 +1,4 @@
+/* Pour toute les pages */
 *{
     box-sizing: border-box;
 }
@@ -8,15 +9,35 @@ body{
     font-size: 18px;
     line-height: 1.6;
 }
+header{
+    background-color: white;
+    padding: 1.5rem 1rem;
+    border-bottom: 1px solid black;
+}
+main{
+    width: 90%;
+    margin: 0 auto;
+}
 h1, h2, a{
     color: rgb(122, 27, 16);
 }
 a{
     font-weight: 700;
 }
+section{
+    background-color: white;
+    padding: 1.75rem 1rem;
+    border: 1px solid white;
+    border-radius: 0.75rem;
+    margin: 1.5rem;
+}
 footer{
     text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    border-top: 1px solid black;
 }
+/* Pour l'index */
 .intro{
     font-size: 22px;
 }
@@ -35,4 +56,33 @@ footer{
 .photo{
     width: 100%;
     border-radius: 0.75rem;
+}
+/* POur les formulaire */
+input{
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid gray;
+    border-radius: 8px;   
+    font-size: 1rem;
+}
+select{
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid gray;
+    border-radius: 8px;   
+    font-size: 1rem;
+}
+textarea{
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid gray;
+    border-radius: 8px;   
+    font-size: 1rem;
+}
+button{
+   background-color:  rgb(122, 27, 16);
+   color: white;
+   padding: 0.5rem; 
+   border: 0;
+   border-radius: 0.3rem;
 }
